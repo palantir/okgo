@@ -76,7 +76,7 @@ github.com/nwaples/rardecode
 # github.com/palantir/amalgomate v1.64.0
 ## explicit; go 1.27.0
 github.com/palantir/amalgomate/amalgomated
-# github.com/palantir/godel/v2 v2.208.0
+# github.com/palantir/godel/v2 v2.209.0
 ## explicit; go 1.27.0
 github.com/palantir/godel/v2/framework/artifactresolver
 github.com/palantir/godel/v2/framework/builtintasks
